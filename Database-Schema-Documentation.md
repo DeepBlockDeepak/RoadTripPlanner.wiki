@@ -1,5 +1,3 @@
-# Database Schema Documentation
-
 This documentation provides an overview of the database schema used in the Flask application, focusing on the models, their relationships, and the design rationale behind them.
 
 ## Entity-Relationship Diagram

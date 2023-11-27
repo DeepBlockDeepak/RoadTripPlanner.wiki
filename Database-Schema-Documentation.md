@@ -2,7 +2,7 @@ This documentation provides an overview of the database schema used in the Flask
 
 ## Entity-Relationship Diagram
 
-`TODO`
+<img width="779" alt="image" src="https://github.com/DeepBlockDeepak/RoadTripPlanner/assets/43120318/56e7bae8-6043-456c-aa95-dab49d845afa">
 
 ## Models Overview
 
